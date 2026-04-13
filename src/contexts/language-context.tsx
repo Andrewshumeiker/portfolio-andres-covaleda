@@ -151,7 +151,7 @@ const translations = {
   },
 } as const;
 
-type TranslationSet = (typeof translations)["en"];
+type TranslationSet = (typeof translations)[Language];
 
 type LanguageContextValue = {
   lang: Language;
