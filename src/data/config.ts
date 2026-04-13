@@ -1,5 +1,5 @@
 const config = {
-  title: "Andres Covaleda | Creative Frontend Developer",
+  title: "Andres Covaleda | Full Stack Developer",
   description: {
     long:
       "Explore Andres Covaleda's interactive portfolio built with Next.js, motion design, and immersive 3D experiences. This space showcases polished interfaces, experimental web interactions, and product-focused frontend craftsmanship.",
@@ -22,8 +22,8 @@ const config = {
   ],
   author: "Andres Covaleda",
   email: "andrescovaleda07@hotmail.com",
-  site: "https://andre-portfolio.vercel.app",
-  role: "Creative Frontend Developer",
+  site: "https://portfolio-andres-covaleda.vercel.app",
+  role: "Full Stack Developer",
   location: "Colombia",
   availabilityLabel: "Available for freelance and product collaborations",
   hero: {
@@ -47,7 +47,7 @@ const config = {
   githubUsername: "Andrewshumeiker",
   githubRepo: "portfolio-andres-covaleda",
   get ogImg() {
-    return this.site + "/assets/seo/og-image.png";
+    return this.site + "/assets/seo/miniatura_port.png";
   },
   social: {
     twitter: "",
